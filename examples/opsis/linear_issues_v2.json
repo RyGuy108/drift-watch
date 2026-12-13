@@ -1,0 +1,4 @@
+{"data": {"issues": {"nodes": [
+  {"id": "9b2e7c1a-55aa-4e0c-8f3d-6a1b2c3d4e5f", "identifier": "ENG-412", "title": "Retry webhook on 5xx", "state": {"name": "In Progress", "type": "started"}, "assignee": {"name": "Sam Lee"}, "updatedAt": "2026-12-13T08:00:00Z", "priority": 2},
+  {"id": "0c1d2e3f-4a5b-4c6d-9e8f-7a6b5c4d3e2f", "identifier": "ENG-415", "title": "Docs for v2 API", "state": {"name": "Todo", "type": "unstarted"}, "assignee": null, "updatedAt": "2026-12-12T09:40:00Z", "priority": 0}]},
+  "pageInfo": {"hasNextPage": false}}}

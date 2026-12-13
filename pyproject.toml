@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drift-watch"
+version = "0.1.0"
+description = "Notice when an API response or an app UI changes structure, and whether it breaks what you rely on"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Ryan Shankar"}]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+drift-watch = "driftwatch.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["driftwatch*"]

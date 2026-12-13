@@ -1,0 +1,12 @@
+{
+  "restaurant": {"id": "4f1c2a9e-1b7d-4c55-9a0e-2f3b8c6d7e10", "name": "Casa Lumbre", "url": "https://example.com/casa-lumbre"},
+  "date": "2026-12-19",
+  "party_size": 4,
+  "slots": [
+    {"start_time": "2026-12-19T19:00:00-06:00", "table_type": "indoor", "price_per_person": "0.00", "currency": "USD", "hold_token": "eyJhbGciOiJIUzI1NiJ9.eyJzbG90IjoiMTkwMCJ9.c2lnbmF0dXJlLWV4YW1wbGU"},
+    {"start_time": "2026-12-19T20:15:00-06:00", "table_type": "bar", "price_per_person": "0.00", "currency": "USD", "hold_token": "eyJhbGciOiJIUzI1NiJ9.eyJzbG90IjoiMjAxNSJ9.c2lnbmF0dXJlLWV4YW1wbGU"}
+  ],
+  "deposit": {"amount": 20, "refundable": true},
+  "loyalty": {"points_available": true},
+  "contact": {"email": "host@example.com", "phone": "+1 512-555-0134"}
+}

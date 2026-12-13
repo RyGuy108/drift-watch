@@ -1,0 +1,12 @@
+{"role": "AXWindow", "title": "Inbox (3) - jordan@example.com", "children": [
+  {"role": "AXToolbar", "children": [
+    {"role": "AXButton", "identifier": "compose", "title": "Compose", "enabled": true},
+    {"role": "AXTextField", "identifier": "search", "placeholder": "Search mail", "editable": true}]},
+  {"role": "AXSplitGroup", "children": [
+    {"role": "AXTable", "identifier": "message-list", "children": [
+      {"role": "AXRow", "title": "Lease renewal from Pat"},
+      {"role": "AXRow", "title": "Your code is 448120"}]},
+    {"role": "AXGroup", "identifier": "reading-pane", "children": [
+      {"role": "AXStaticText", "identifier": "subject", "value": "Lease renewal"},
+      {"role": "AXTextArea", "identifier": "reply-body", "value": "Hi Pat, card 4242 4242 4242 4242 works", "editable": true},
+      {"role": "AXButton", "identifier": "send", "title": "Send", "enabled": true}]}]}]}

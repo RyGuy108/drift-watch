@@ -1,0 +1,15 @@
+{"role": "AXWindow", "title": "Inbox (5) - jordan@example.com", "children": [
+  {"role": "AXToolbar", "children": [
+    {"role": "AXButton", "identifier": "compose", "title": "New message", "enabled": true},
+    {"role": "AXTextField", "identifier": "search", "placeholder": "Search", "editable": true},
+    {"role": "AXButton", "identifier": "ai-summary", "title": "Summarize", "enabled": true}]},
+  {"role": "AXSplitGroup", "children": [
+    {"role": "AXTable", "identifier": "message-list", "children": [
+      {"role": "AXRow", "title": "Lease renewal from Pat"},
+      {"role": "AXRow", "title": "Dinner Friday?"},
+      {"role": "AXRow", "title": "Your code is 448120"}]},
+    {"role": "AXGroup", "identifier": "reading-pane", "children": [
+      {"role": "AXStaticText", "identifier": "subject", "value": "Lease renewal"},
+      {"role": "AXGroup", "identifier": "composer", "children": [
+        {"role": "AXWebArea", "identifier": "reply-body", "value": "Hi Pat", "editable": true},
+        {"role": "AXButton", "identifier": "send", "title": "Send", "enabled": false}]}]}]}]}

@@ -1,0 +1,16 @@
+{
+  "store": "drift.db",
+  "webhook": "env:DRIFT_WEBHOOK",
+  "every": "15m",
+  "targets": [
+    {"id": "book-table", "kind": "json", "every": "5m",
+     "url": "https://api.example.com/v1/restaurants/casa-lumbre/availability?party=4",
+     "headers": {"Authorization": "env:EXAMPLE_API_TOKEN"},
+     "requires": ["$.slots[].start", "$.slots[].hold_token"]},
+    {"id": "mail-reply", "kind": "tree",
+     "command": ["python3", "dump_tree.py", "Mail"],
+     "requires": ["**/AXTextArea#reply-body", "**/AXButton#send"]},
+    {"id": "linear-issues", "kind": "json", "file": "opsis/linear_issues_v2.json",
+     "requires": ["$.data.issues.nodes[].identifier", "$.data.issues.nodes[].assignee.name"]}
+  ]
+}
