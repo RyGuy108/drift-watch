@@ -36,6 +36,34 @@ a moved or disabled control does. Text from the screen passes through a
 local scrubber (keys, tokens, emails, card numbers, phone numbers, secret
 fields) before anything is stored.
 
+## See it run
+
+![Terminal: drift-watch check records a baseline, then alerts when the v2 files arrive](docs/images/cycle.png)
+
+1. **Baseline:** the first check stores each target's structure as its baseline.
+2. **Broken:** the booking response renamed `slots[].start`, which this target relies on.
+3. **Changed, not broken:** a second reader of the same response relies on other fields, so it is only `changed`.
+4. **UI requirement lost:** the mail app's reply box became a web view and the send button is disabled.
+5. **Status page:** `status --html` writes the page shown below.
+
+![Terminal: diff of two API responses with requirements, and diff of two accessibility trees](docs/images/diff.png)
+
+1. **Affecting change:** `!` marks a breaking change to a path the reader requires.
+2. **Reader verdict:** with `--requires`, diff says whether this reader is broken and exits 1.
+3. **Moved control:** the send button moved into a new composer group.
+4. **Disabled:** the same button's `enabled` flag went from True to False.
+5. **Role change:** the reply text area became an `AXWebArea`.
+6. **Cosmetic:** text changes are counted but are not drift.
+
+![HTML status page with one row per target, its status and what changed](docs/images/status.png)
+
+1. **Broken target:** red means a change hit something the target requires.
+2. **What broke:** the required path that changed.
+3. **Changed target:** amber means the structure changed but nothing it requires.
+4. **UI detail:** which tree selectors no longer match a usable element.
+
+The first and last images come from a config with the five file targets in `examples/demo.py`, checked once with the v1 files and once with the v2 files. The diffs are the commands shown; long tree paths are wrapped onto a second line.
+
 ## Try it
 
 ```bash
